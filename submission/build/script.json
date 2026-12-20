@@ -1,0 +1,36 @@
+[
+ {"scene": "title", "pre": 1.0, "lines": [
+  ["This is Next Leaf, a puzzle about one choice every plant makes.", 0.4],
+  ["After it grows a leaf, how far around the stem should the next one go?", 0.8]]},
+ {"scene": "why", "pre": 0.3, "lines": [
+  ["It matters because leaves live on sunlight.", 0.35],
+  ["Turn too little, and each new leaf sits right on top of the last one.", 0.35],
+  ["Here are eight leaves turning only 20 degrees. Almost half of all that leaf is in the shade.", 0.6],
+  ["And here they turn halfway round, 180 degrees. Now they pile up in two stacks, and most of it is shaded.", 0.8]]},
+ {"scene": "play", "pre": 0.3, "lines": [
+  ["So you play it. Each plant gives you a goal and five tries.", 0.4],
+  ["Choose an angle, grow the plant, and see how much of its leaf area is in the sun.", 0.5],
+  ["The small bars show every leaf, from the oldest at the bottom of the stem to the newest at the top.", 1.2],
+  ["A square turn, 90 degrees, stacks leaves in four columns. Not good enough.", 1.0],
+  ["135 degrees is close. So close that it misses by a tenth of a percent.", 1.0],
+  ["157 degrees. That one thrives.", 1.0]]},
+ {"scene": "curve", "pre": 0.3, "lines": [
+  ["Then the game shows what you were searching through: the sun caught at every angle from 0 to 180 degrees.", 0.5],
+  ["Your tries are marked on it. The deep dips are angles where leaves line up.", 0.5],
+  ["The gold line is the golden angle, 137 and a half degrees, which turns up again and again in real plants.", 0.4],
+  ["On this plant, in this model, it is good, but it is not the best.", 1.0]]},
+ {"scene": "crowd", "pre": 0.3, "lines": [
+  ["The other plants behave differently. This one has 21 leaves fighting for one patch of sun, and its best angle is nowhere near the first one's.", 1.0]]},
+ {"scene": "own", "pre": 0.3, "lines": [
+  ["You can also build your own. Change the number of leaves, their width, or the space up the stem, and the whole curve moves.", 1.6]]},
+ {"scene": "how", "pre": 0.3, "lines": [
+  ["How it works: each leaf is a flat oval, and the sun is morning, noon and afternoon rays.", 0.35],
+  ["The app slides every leaf along the rays onto the ground. From the top leaf down, a leaf is lit wherever no higher leaf got there first.", 0.35],
+  ["It's written in TypeScript and React, and it all runs in your browser.", 0.6]]},
+ {"scene": "limits", "pre": 0.3, "lines": [
+  ["It is a simple model. Real leaves tilt, curl and follow the light, and real plants don't calculate angles.", 0.35],
+  ["Scientists still debate whether the golden angle is special for catching light, and the page links to that research.", 0.8]]},
+ {"scene": "end", "pre": 0.3, "lines": [
+  ["Aayush Shah made Next Leaf with the assistance of Claude Code. The app itself uses no AI.", 0.4],
+  ["Where would you grow the next leaf?", 2.0]]}
+]
